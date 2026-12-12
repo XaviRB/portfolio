@@ -1,7 +1,9 @@
 import { Flex, Heading, Text } from "@/once-ui/components";
+import { SiteShell } from "@/app/components";
 
 export default function NotFound() {
     return (
+        <SiteShell>
         <Flex
             as="section"
             direction="column" alignItems="center">
@@ -20,5 +22,6 @@ export default function NotFound() {
                 The page you are looking for does not exist.
             </Text>
         </Flex>
+        </SiteShell>
     )
 }

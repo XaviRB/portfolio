@@ -1,4 +1,4 @@
-const baseURL = 'nextjs-portfolio.up.railway.app'
+const baseURL = 'xrodriguez.dev'
 
 const routes = {
     '/':     true,

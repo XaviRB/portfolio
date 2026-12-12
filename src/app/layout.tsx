@@ -3,9 +3,8 @@ import "@/once-ui/tokens/index.scss";
 
 import classNames from 'classnames';
 
-import { Flex, Background } from '@/once-ui/components'
-import { Footer, Header, RouteGuard } from "@/app/components";
-import { baseURL, effects, home, person, style } from '@/app/resources'
+import { Flex } from '@/once-ui/components'
+import { baseURL, home, person, style } from '@/app/resources'
 
 import { Inter } from 'next/font/google'
 import { Source_Code_Pro } from 'next/font/google';
@@ -86,28 +85,7 @@ export default function RootLayout({ children } : RootLayoutProps) {
 				as="body"
 				fillWidth margin="0" padding="0"
 				direction="column">
-				<Background
-					gradient={effects.gradient}
-					dots={effects.dots}
-					lines={effects.lines}/>
-				<Flex
-					fillWidth
-					minHeight="16">
-				</Flex>
-				<Header/>
-				<Flex
-					zIndex={0}
-					fillWidth paddingY="l" paddingX="l"
-					justifyContent="center" flex={1}>
-					<Flex
-						justifyContent="center"
-						fillWidth minHeight="0">
-						<RouteGuard>
-							{children}
-						</RouteGuard>
-					</Flex>
-				</Flex>
-				<Footer/>
+				{children}
 			</Flex>
 		</Flex>
 	);

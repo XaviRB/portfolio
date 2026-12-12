@@ -28,7 +28,7 @@ const social = [
     {
         name: 'Email',
         icon: 'email',
-        link: 'xavier.rgz.bng@gmail.com',
+        link: 'mailto:xavier.rgz.bng@gmail.com',
     },
 ]
 
@@ -70,7 +70,7 @@ const about = {
                 timeframe: 'Aug 2024 - Present',
                 role: 'QA Software Engineer',
                 achievements: [
-                    <>Software QA Engineer embedded within T-Mobile's clients, responsible for ensuring the quality, reliability, and performance of device-integrated software and wireless protocol solutions across both manual and automated testing</>,
+                    <>Software QA Engineer embedded within T-Mobile&apos;s clients, responsible for ensuring the quality, reliability, and performance of device-integrated software and wireless protocol solutions across both manual and automated testing</>,
                     <>Supervise and collaborate with the robotic automation team, ensuring T-Mobile software validation on devices under automation by authoring test plans that ensure device functionality and client software integration</>,
                     <>Develop and execute comprehensive test plans ensuring the quality and reliability of device-integrated software and wireless protocols across client platforms including MI, MCM, CH, CM, MS, Adapt, and CDM</>,
                     <>Implement and maintain test automation frameworks using Python and RPA tools, significantly improving testing efficiency and reducing manual effort</>,
@@ -108,7 +108,7 @@ const about = {
                     <>Provided technical support and troubleshooting for web-based applications, ensuring optimal functionality and user satisfaction. Developed and maintained relationships with users to improve the software experience.</>,
                     <>Successfully implemented over 20 website features, leading to an increase in site traffic and user engagement by 65%.</>,
                     <>Developed over 15 server-side applications, enhancing website functionality and user experience.</>,
-                    <>Efficiently managed multiple projects concurrently, meeting all deadlines and achieving the institute's goals and targets.</>
+                    <>Efficiently managed multiple projects concurrently, meeting all deadlines and achieving the institute&apos;s goals and targets.</>
 
                 ],
                 images: [ ]

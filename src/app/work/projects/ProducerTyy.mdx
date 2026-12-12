@@ -1,0 +1,44 @@
+---
+title: "Producer_Tyy"
+publishedAt: "2026-12-11"
+summary: "A single-page site for music producer Ty Ellis, known as Producer_Tyy. Visitors can play his beats, watch a studio session, and message him about leasing a beat or working together. Built with Next.js, React and TypeScript, with a custom audio player and a frosted glass design."
+images:
+  - "/images/projects/project-01/producertyy1.png"
+team:
+  - name: "Xavier Rodriguez"
+    role: "Web Developer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/xavier-rodriguez-a9120023b/"
+link: "/tj"
+---
+
+## Overview
+
+Ty Ellis, known as Producer_Tyy, is a producer, songwriter and singer whose work ranges across hip-hop, soul, Afrobeats, Latin and R&B. His music lived on Instagram and TikTok, so he needed one place where people could hear his beats and ask about them.
+
+The site lives inside this portfolio at [/tj](/tj), but has its own layout, design and share image, so it feels like its own website.
+
+## Key Features
+
+- **Custom Audio Player**: Four beats with waveforms drawn from the actual audio files. Visitors can drag to any point, and a now-playing bar stays with them as they scroll. Only one beat or video makes sound at a time.
+- **Beat Inquiries**: Instagram links can't pre-fill a message, so each beat has a button that copies a ready-made message with its name, then opens Ty's DMs to paste it in.
+- **Frosted Glass Design**: The cream intro stays in place while a sheet of green glass slides over it. Each section below is tinted by one of Ty's own photos or videos, blurred behind the glass.
+- **Mobile Layout**: The first section is rearranged for phones, with Ty's name first, then the video, then the buttons.
+- **Accessibility**: Works with a keyboard, and respects visitors who turn off motion or transparency on their device.
+
+## Technologies Used
+
+- **Next.js / React**: For the page, its separate layout and image optimization.
+- **TypeScript**: For the audio player and the typed content file that holds all of the site's text.
+- **Sass**: For the glass effects and scroll-driven animation, with no animation library.
+- **FFmpeg**: For preparing the video and photos for the web and measuring the waveforms.
+
+## Challenges and Learnings
+
+The main challenge was giving Ty's page its own identity without starting a second project. I separated the portfolio's header, footer and background into their own layout, so both sites share one codebase without sharing a look.
+
+The glass effect also took some debugging. The blur was missing in Chrome because the CSS build was keeping only the Safari version of the rule. Finding that was a good reminder to check the final build, and not just the code I wrote.
+
+## Outcome
+
+Ty has a home for his music where someone can go from hearing a beat to messaging him about it in a couple of taps. All of the text, links and beats sit in a single file, so the site is simple to update as he releases more.

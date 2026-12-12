@@ -1,7 +1,7 @@
 import { getPosts } from '@/app/utils';
 import { Flex } from '@/once-ui/components';
 import { Projects } from '@/app/work/components/Projects';
-import { baseURL, person, work } from '../resources';
+import { baseURL, person, work } from '@/app/resources';
 
 export function generateMetadata() {
 	const title = work.title;
