@@ -1,0 +1,47 @@
+---
+title: "Mandelbrot Maps"
+publishedAt: "2026-12-19"
+summary: "An interactive explorer for the Mandelbrot and Julia sets, drawn live on the GPU. Pan, zoom and rotate either set, and the Julia set changes as you move around the Mandelbrot set. A rewrite of Joao Maio's open-source Mandelbrot Maps in React 19, TypeScript and WebGL, with a deep-zoom mode that goes far past normal GPU precision."
+images:
+  - "/images/projects/project-01/mandelbrot-maps1.png"
+  - "/images/projects/project-01/mandelbrot-maps2.png"
+team:
+  - name: "Xavier Rodriguez"
+    role: "Web Developer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/xavier-rodriguez-a9120023b/"
+link: "/mandelbrot"
+---
+
+## Overview
+
+Mandelbrot Maps shows the Mandelbrot set and a Julia set side by side. Every point in the Mandelbrot set has its own Julia set, and the right-hand viewer always shows the one for the point at the centre of the left-hand viewer. Moving around one set reshapes the other.
+
+It's a rewrite of [Mandelbrot Maps](https://github.com/JMaio/mandelbrot-maps), an open-source project Joao Maio built at the University of Edinburgh. I kept its maths, shaders and link format, and rebuilt the rest on a current stack. It lives inside this portfolio at [/mandelbrot](/mandelbrot), with its own full-screen layout.
+
+## Key Features
+
+- **Live GPU Rendering**: Each viewer is drawn by a WebGL shader, one pixel at a time, so panning, zooming and rotating stay smooth.
+- **Deep Zoom**: Normal graphics maths runs out of precision at about 100,000× zoom. Deep zoom uses perturbation theory to keep going, with detail past a trillion times (10¹²): one point is worked out to about 31 digits, every pixel is drawn as a small offset from it, and up to 8,192 iterations bring out the finest structure.
+- **Shareable Links**: Both views are saved in the address bar, so a link or bookmark opens exactly where you left off.
+- **Minimaps and Coordinates**: A small overview shows where you are when zoomed in, and a panel shows the exact position, with a form to jump to any point.
+- **Misiurewicz Shading**: An optional colouring that splits the set into regions around Misiurewicz points, where the Mandelbrot set looks like its Julia sets.
+- **Touch and Mouse**: Drag, scroll and pinch to move, zoom and rotate on any device.
+
+## Technologies Used
+
+- **React / TypeScript**: For the interface, with the settings saved between visits.
+- **WebGL (twgl.js)**: For the fractal shaders.
+- **react-spring and use-gesture**: For smooth motion that follows your finger or mouse.
+- **double.js and a Web Worker**: For deep zoom's high-precision maths, kept off the main thread.
+- **Vitest**: For tests of the deep-zoom maths, link parsing and zoom controls.
+
+## Challenges and Learnings
+
+The rendering loop never touches React's state. Position, zoom and rotation live in animation values that the WebGL loop reads directly every frame, so React only re-renders when a setting changes. That's what keeps it at 60 frames per second.
+
+Deep zoom had bugs carried over from the original. The search for a reference point widened instead of narrowing, so it could pick a point far outside the view. The orbit data was read from the wrong texture positions for some sizes. And the texture holding that data never uploaded at all in browsers using WebGL 2, which needs a different format for decimal numbers, so deep zoom drew a flat colour. That last one only showed up when I ran the page in a real browser, after every test had passed. Fixing these, and moving the heavy maths into a Web Worker so the page no longer froze after each move, taught me a lot about where floating-point precision runs out.
+
+## Outcome
+
+The explorer runs inside the portfolio as its own full-screen page, with a link back here. The original's rendering maths is intact, now with tests around it, and it's ready for the remaining v1 features, like the guided Tan's theorem tour.

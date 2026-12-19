@@ -1,0 +1,26 @@
+Mandelbrot Maps explorer (this folder, served at /mandelbrot)
+==============================================================
+
+The code in this folder is a rewrite of Mandelbrot Maps by Joao Maio, built in
+2019/2020 as an Honours Project at the University of Edinburgh (supervised by
+Philip Wadler):
+
+    https://github.com/JMaio/mandelbrot-maps
+
+The original is licensed under the GNU General Public License, version 3. This
+rewrite carries over its rendering maths, shaders and URL format, so this folder
+is a derivative work and is covered by the GPL-3.0 as well:
+
+    https://www.gnu.org/licenses/gpl-3.0.html
+
+It is NOT covered by the CC BY-NC 4.0 licence in the repository root.
+
+Other credits:
+
+- shaders/mandelbrot.ts, shaders/julia.ts and shaders/misiurewiczDomains.ts are
+  adapted from "Mandelbrot - smooth" by Inigo Quilez
+  (https://www.shadertoy.com/view/4df3Rn), licensed under Creative Commons
+  Attribution-NonCommercial-ShareAlike 3.0 Unported.
+- shaders/mandelbrotDeep.ts and lib/deepOrbit.ts are adapted from
+  @munrocket/deep-fractal (GPL-3.0).
+- The first Mandelbrot Maps was a Java applet by Iain Parris (2008).

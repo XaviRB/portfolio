@@ -6,7 +6,7 @@ const person = {
     get name() {
         return `${this.firstName} ${this.lastName}`;
     },
-    role:      'QA Software Engineer',
+    role:      'Software Integration Test Engineer',
     avatar:    '/images/avatar.jpg',
     location:  'America/Los_Angeles',        // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
     languages: ['English', 'Spanish']  // optional: Leave the array empty if you don't want to display languages
@@ -38,7 +38,7 @@ const home = {
     title: `${person.name}'s Portfolio`,
     description: `Portfolio website showcasing my work as a ${person.role}`,
     headline: <>Engineer and Builder </>,
-    subline: <>Hello, I am <SparkleFx speed="slow"count={100}><i><b>Xavier Rodriguez</b></i></SparkleFx> a <SparkleFx speed="slow"count={100}><i><b>QA Software Engineer</b></i></SparkleFx> at <InlineCode>Denali</InlineCode>, where I work <br/>with a talented team. <br/> <br/>A Proficient Engineer from Bellevue, Washington. Always striving to learn cutting-edge technologies and frameworks. I have the ability to build projects and collaborate with diverse teams. </>
+    subline: <>Hello, I am <SparkleFx speed="slow"count={100}><i><b>Xavier Rodriguez</b></i></SparkleFx> a <SparkleFx speed="slow"count={100}><i><b>Software Integration Test Engineer</b></i></SparkleFx> at <InlineCode>PACCAR</InlineCode>, where I work <br/>with a talented team. <br/> <br/>A Proficient Engineer from Bellevue, Washington. Always striving to learn cutting-edge technologies and frameworks. I have the ability to build projects and collaborate with diverse teams. </>
 }
 
 const about = {
@@ -66,9 +66,30 @@ const about = {
         title: 'Work Experience',
         experiences: [
             {
+                company: 'PACCAR',
+                timeframe: 'Oct 2026 - Present',
+                role: 'Software Integration Test Engineer',
+                achievements: [
+                    <>Global PACCAR Electronics designs the next generation vehicle controls, display systems, and autonomous technologies behind Kenworth, Peterbilt, and DAF trucks. I validate and integrate embedded software for their electronic control units (ECUs) across internal combustion (ICE), battery electric (BEV), digital display, and autonomous systems</>,
+                    <>Build automated tests in MATLAB/Simulink and dSPACE, and analyze CAN/J1939 traffic in Vector CANoe with CAPL scripts</>,
+                    <>Test virtual ECUs (vECU), validating CAN and J1939 traces in Vector CANoe and CANalyzer and measurement data in ATI Vision</>,
+                    <>Investigate, troubleshoot, and resolve software defects, reproducing them in CANoe and dSPACE and tracing each to root cause</>,
+                    <>Create, maintain, and execute test cases traced to software requirement specifications in our requirements management platform, managed in IBM Rational Quality Manager</>,
+                    <>Verify defect fixes and perform final integration testing before hardware in the loop (HIL) and system level testing</>,
+                    <>Assess testing effectiveness by analyzing metrics across the SDLC/STLC and recommend improvements to coverage and process</>,
+                    <>Design and implement Python test automation frameworks, harnesses, and reusable libraries that streamline testing across projects, using GitHub Copilot to speed up authoring</>,
+                    <>Develop automated test tools, including scripts, utilities, test data sets, and CAN network simulations driven by CAPL</>,
+                    <>Execute automated test suites in dSPACE, analyze results, and document findings, tracking defects and sprint tickets through resolution</>,
+                    <>Contribute to the procedures, best practices, and standards that strengthen the reliability of delivered vehicle software</>,
+                    <><b>Skills:</b> <InlineCode>Python</InlineCode> <InlineCode>MATLAB/Simulink</InlineCode> <InlineCode>dSPACE</InlineCode> <InlineCode>Vector CANoe</InlineCode> <InlineCode>CANalyzer</InlineCode> <InlineCode>CAPL</InlineCode> <InlineCode>CAN / J1939</InlineCode> <InlineCode>ATI Vision</InlineCode> <InlineCode>Virtual ECUs (vECU)</InlineCode> <InlineCode>Hardware in the Loop (HIL)</InlineCode> <InlineCode>IBM Rational Quality Manager</InlineCode> <InlineCode>GitHub Copilot</InlineCode></>,
+                ],
+                images: [ // optional: leave the array empty if you don't want to display images
+                ]
+            },
+            {
                 company: 'Denali Advanced Integration',
-                timeframe: 'Aug 2024 - Present',
-                role: 'QA Software Engineer',
+                timeframe: 'Aug 2024 - Dec 2026',
+                role: 'Software QA Engineer',
                 achievements: [
                     <>Software QA Engineer embedded within T-Mobile&apos;s clients, responsible for ensuring the quality, reliability, and performance of device-integrated software and wireless protocol solutions across both manual and automated testing</>,
                     <>Supervise and collaborate with the robotic automation team, ensuring T-Mobile software validation on devices under automation by authoring test plans that ensure device functionality and client software integration</>,
@@ -133,6 +154,7 @@ const about = {
             {
                 title: 'Western Washington University',
                 description: <><i>Bachelors of Science & Engineering: Mathematics / Computer Science</i><br/>
+                        <b>GPA:</b> 3.02<br/>
                         <ul>
                         <li><b>Relevant Coursework:</b></li>
                         <ul>
