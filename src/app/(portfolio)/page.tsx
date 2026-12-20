@@ -73,7 +73,10 @@ export default function Home() {
 					.hero-section {
 						height: calc(100vh - 7rem);
 						min-height: 520px;
+						/* Lift the centred content a little above the true middle. */
+						padding-bottom: 4rem;
 					}
+					.hero-scroll { bottom: 2rem; }
 					.hero-inner {
 						display: flex;
 						flex-direction: row;
@@ -92,8 +95,8 @@ export default function Home() {
 						opacity: 0;
 						animation: heroGlowReveal 2s ease-in-out 0.2s forwards;
 						box-shadow:
-							0 0 40px 12px color-mix(in srgb, var(--brand-solid-strong) 35%, transparent),
-							0 0 80px 30px color-mix(in srgb, var(--brand-solid-strong) 15%, transparent);
+							0 0 40px 12px color-mix(in srgb, var(--function-brand-300) 75%, transparent),
+							0 0 80px 30px color-mix(in srgb, var(--function-brand-300) 35%, transparent);
 					}
 					.hero-photo {
 						width: 220px;
@@ -109,24 +112,32 @@ export default function Home() {
 					}
 
 					@media (max-width: 768px) {
+						/* Grow with the content instead of a fixed height, so a short
+						   screen scrolls rather than clipping the text. */
 						.hero-section {
-							height: calc(100vh - 2rem);
-							min-height: 0;
+							height: auto;
+							min-height: calc(100vh - 2rem);
+							min-height: calc(100svh - 2rem);
+							padding-bottom: 0;
 						}
 						.hero-inner {
 							flex-direction: column;
 							align-items: center;
 							text-align: center;
 							gap: 1.5rem;
-							padding: 80px 1rem 80px;
+							/* Bottom padding keeps the buttons clear of the fixed
+							   bottom navigation bar. */
+							padding: 1rem 1rem 6.5rem;
 						}
+						/* No room for the scroll hint above the bottom nav on phones. */
+						.hero-scroll { display: none; }
 						.hero-photo-wrapper {
 							order: 0;
 							width: 180px;
 							height: 180px;
 							box-shadow:
-								0 0 30px 8px color-mix(in srgb, var(--brand-solid-strong) 35%, transparent),
-								0 0 60px 20px color-mix(in srgb, var(--brand-solid-strong) 15%, transparent);
+								0 0 30px 8px color-mix(in srgb, var(--function-brand-300) 75%, transparent),
+								0 0 60px 20px color-mix(in srgb, var(--function-brand-300) 35%, transparent);
 						}
 						.hero-photo { width: 180px; height: 180px; }
 						.hero-text { order: 1; align-items: center; }
@@ -188,7 +199,8 @@ export default function Home() {
 
 				{/* Scroll indicator */}
 				<Flex
-					style={{ position: 'absolute', bottom: '2rem', left: '50%', transform: 'translateX(-50%)' }}
+					className="hero-scroll"
+					style={{ position: 'absolute', left: '50%', transform: 'translateX(-50%)' }}
 					direction="column" alignItems="center" gap="8">
 					<Text variant="body-default-xs" onBackground="neutral-weak">scroll</Text>
 					<svg width="16" height="24" viewBox="0 0 16 24" fill="none" style={{ opacity: 0.4 }}>

@@ -1,0 +1,10 @@
+// Site-level tweaks to Once UI's theme tokens. Loaded after the token files in
+// the root layout, so these win without editing the vendored Once UI sources.
+
+[data-theme="dark"] {
+    // Brand-coloured text (role labels, job titles) defaults to the 800 step,
+    // which is near-neon for the moss palette. Use a lighter take on the forest
+    // green of the /tj page's primary button (#126b3d), same hue but bright
+    // enough to read on the dark background (about 6.8:1 contrast).
+    --brand-on-background-weak: #20a85e;
+}
