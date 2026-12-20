@@ -15,3 +15,37 @@
         align-self: center;
     }
 }
+// Company logos sit above the company name. Most go on a white tile so
+// dark-on-white artwork stays legible in the dark theme; a logo that already
+// has its own background (WWU's blue block) uses the bare variant.
+.companyLogo,
+.companyLogoBare {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    margin-bottom: var(--static-space-12);
+
+    img {
+        height: 100%;
+        width: auto;
+        max-width: 160px;
+        object-fit: contain;
+    }
+}
+
+.companyLogo {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+// WWU's square block carries small text, so it gets more height than the wide logos.
+.companyLogoBare {
+    height: 72px;
+
+    img {
+        border-radius: 8px;
+    }
+}

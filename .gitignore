@@ -37,3 +37,7 @@ next-env.d.ts
 
 # source media for /tj (published copies live in public/tj)
 /TJ Context/
+
+# local agent/planning notes
+/AGENTS.md
+/Goals that I want completed for this project.md

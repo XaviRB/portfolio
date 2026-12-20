@@ -12,6 +12,9 @@ const withMDX = mdx({
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     pageExtensions: ['ts', 'tsx', 'md', 'mdx'],
+    // Let other devices on the home network (e.g. http://192.168.88.7:3000) use the
+    // dev server; without this Next blocks dev-only requests from non-localhost hosts.
+    allowedDevOrigins: ['192.168.88.*'],
     turbopack: {
         resolveAlias: {
             'react':                 'next/dist/compiled/react',

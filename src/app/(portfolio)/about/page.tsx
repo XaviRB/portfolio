@@ -2,6 +2,7 @@ import { Avatar, Button, Flex, Heading, Icon, IconButton, SmartImage, Tag, Text 
 import { person, about, social, baseURL } from '@/app/resources'
 import TableOfContents from '@/app/about/components/TableOfContents';
 import styles from '@/app/about/about.module.scss'
+import Image from 'next/image';
 
 export function generateMetadata() {
 	const title = about.title;
@@ -219,12 +220,28 @@ export default function About() {
                                         width: number;
                                         height: number;
                                     }>;
+                                    const logo = (experience as { logo?: {
+                                        src: string;
+                                        alt: string;
+                                        width: number;
+                                        height: number;
+                                        bare?: boolean;
+                                    } }).logo;
 
                                     return (
                                     <Flex
                                         key={`${experience.company}-${experience.role}-${index}`}
                                         fillWidth
                                         direction="column">
+                                        {logo && (
+                                            <span className={logo.bare ? styles.companyLogoBare : styles.companyLogo}>
+                                                <Image
+                                                    src={logo.src}
+                                                    alt={logo.alt}
+                                                    width={logo.width}
+                                                    height={logo.height}/>
+                                            </span>
+                                        )}
                                         <Flex
                                             fillWidth
                                             justifyContent="space-between"

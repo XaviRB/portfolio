@@ -67,6 +67,7 @@ const about = {
         experiences: [
             {
                 company: 'PACCAR',
+                logo: { src: '/images/logos/paccar.webp', alt: 'PACCAR logo', width: 322, height: 79 },
                 timeframe: 'Oct 2026 - Present',
                 role: 'Software Integration Test Engineer',
                 achievements: [
@@ -88,6 +89,7 @@ const about = {
             },
             {
                 company: 'Denali Advanced Integration',
+                logo: { src: '/images/logos/denali.webp', alt: 'Denali Advanced Integration logo', width: 826, height: 481 },
                 timeframe: 'Aug 2024 - Dec 2026',
                 role: 'Software QA Engineer',
                 achievements: [
@@ -107,6 +109,7 @@ const about = {
             },
             {
                 company: 'Kerry',
+                logo: { src: '/images/logos/kerry.webp', alt: 'Kerry logo', width: 824, height: 173 },
                 timeframe: 'Apr 2024 - Aug 2024',
                 role: 'QA Laboratory Technician',
                 achievements: [
@@ -121,6 +124,7 @@ const about = {
             },
             {
                 company: 'Western Washington University',
+                logo: { src: '/images/projects/project-01/wwuLogo.png', alt: 'Western Washington University logo', width: 300, height: 280, bare: true },
                 timeframe: 'Sep 2022 - Dec 2023',
                 role: 'Web Developer',
                 achievements: [
