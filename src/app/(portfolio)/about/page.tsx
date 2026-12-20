@@ -233,15 +233,6 @@ export default function About() {
                                         key={`${experience.company}-${experience.role}-${index}`}
                                         fillWidth
                                         direction="column">
-                                        {logo && (
-                                            <span className={logo.bare ? styles.companyLogoBare : styles.companyLogo}>
-                                                <Image
-                                                    src={logo.src}
-                                                    alt={logo.alt}
-                                                    width={logo.width}
-                                                    height={logo.height}/>
-                                            </span>
-                                        )}
                                         <Flex
                                             fillWidth
                                             justifyContent="space-between"
@@ -264,6 +255,15 @@ export default function About() {
                                             marginBottom="m">
                                             {experience.role}
                                         </Text>
+                                        {logo && (
+                                            <span className={logo.bare ? styles.companyLogoBare : styles.companyLogo}>
+                                                <Image
+                                                    src={logo.src}
+                                                    alt={logo.alt}
+                                                    width={logo.width}
+                                                    height={logo.height}/>
+                                            </span>
+                                        )}
                                         <Flex
                                             as="ul"
                                             direction="column" gap="16">

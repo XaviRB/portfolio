@@ -15,7 +15,7 @@
         align-self: center;
     }
 }
-// Company logos sit above the company name. Most go on a white tile so
+// Company logos sit below the company name and role. Most go on a white tile so
 // dark-on-white artwork stays legible in the dark theme; a logo that already
 // has its own background (WWU's blue block) uses the bare variant.
 .companyLogo,
@@ -25,7 +25,7 @@
     align-items: center;
     justify-content: center;
     height: 56px;
-    margin-bottom: var(--static-space-12);
+    margin-bottom: var(--static-space-20);
 
     img {
         height: 100%;
