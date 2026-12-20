@@ -89,7 +89,7 @@ const about = {
             },
             {
                 company: 'Denali Advanced Integration',
-                logo: { src: '/images/logos/denali.webp', alt: 'Denali Advanced Integration logo', width: 826, height: 481 },
+                logo: { src: '/images/logos/denali-advanced-integration.webp', alt: 'Denali Advanced Integration logo', width: 796, height: 314 },
                 timeframe: 'Aug 2024 - Dec 2026',
                 role: 'Software QA Engineer',
                 achievements: [
@@ -124,7 +124,7 @@ const about = {
             },
             {
                 company: 'Western Washington University',
-                logo: { src: '/images/projects/project-01/wwuLogo.png', alt: 'Western Washington University logo', width: 300, height: 280, bare: true },
+                logo: { src: '/images/logos/western.webp', alt: 'Western Washington University logo', width: 836, height: 166 },
                 timeframe: 'Sep 2022 - Dec 2023',
                 role: 'Web Developer',
                 achievements: [

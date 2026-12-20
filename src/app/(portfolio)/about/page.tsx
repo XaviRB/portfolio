@@ -225,7 +225,6 @@ export default function About() {
                                         alt: string;
                                         width: number;
                                         height: number;
-                                        bare?: boolean;
                                     } }).logo;
 
                                     return (
@@ -256,7 +255,7 @@ export default function About() {
                                             {experience.role}
                                         </Text>
                                         {logo && (
-                                            <span className={logo.bare ? styles.companyLogoBare : styles.companyLogo}>
+                                            <span className={styles.companyLogo}>
                                                 <Image
                                                     src={logo.src}
                                                     alt={logo.alt}
